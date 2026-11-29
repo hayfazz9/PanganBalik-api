@@ -10,6 +10,7 @@ import { Reservation } from './entities/reservation.entity.js';
 import { MerchantsModule } from './merchants/merchants.module.js';
 import { FoodsModule } from './foods/foods.module.js';
 import { ReservationsModule } from './reservations/reservations.module.js';
+import { AuthModule } from './auth/auth.module.js';
 
 export const { ObserveModule, ObserveInstrument } = createObserveModule();
 
@@ -49,6 +50,9 @@ export const { ObserveModule, ObserveInstrument } = createObserveModule();
     FoodsModule,
 
     ReservationsModule,
+
+    AuthModule,
+    
   ],
   controllers: [AppController],
   providers: [AppService],

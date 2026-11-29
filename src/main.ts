@@ -19,6 +19,7 @@ async function bootstrap() {
   .setTitle('PanganBalik API')
   .setDescription('Dokumentassi REST API PanganBalik')
   .setVersion('1.0')
+  .addBearerAuth()
   .build();
 
   const document = SwaggerModule.createDocument(app, config);
